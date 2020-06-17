@@ -83,3 +83,9 @@ RedditLockscreen -subreddit wallpaper
 ```powershell
 RedditLockscreen -subreddit ("wallpaper", "cute")
 ```
+
+#### `-sort`
+
+Specifies how reddit will sort results during a single execution of `RedditLockscreen`.
+Accepted values are: `new` and `hot`.
+Default will use value set in config.

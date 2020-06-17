@@ -89,3 +89,16 @@ RedditLockscreen -subreddit ("wallpaper", "cute")
 Specifies how reddit will sort results during a single execution of `RedditLockscreen`.
 Accepted values are: `new` and `hot`.
 Default will use value set in config.
+
+```powershell
+RedditLockscreen -sort new
+```
+
+#### `-nsfw`
+
+Specifies that nsfw content can be used during a single execution of `RedditLockscreen`.
+Default will use value set in config.
+
+```powershell
+RedditLockscreen -nsfw
+```

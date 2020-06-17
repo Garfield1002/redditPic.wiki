@@ -68,7 +68,7 @@ RedditLockscreen -remove ("wallpaper", "cute")
 
 #### `-uninstall`
 
-Uninstalls the script, see [Uninstall](#Uninstall) for more details.
+Uninstalls the script, see [ReadMe](https://github.com/Garfield1002/redditPic/blob/master/README.md) for more details.
 
 #### `-subreddit`
 

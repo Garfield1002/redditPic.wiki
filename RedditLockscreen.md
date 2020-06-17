@@ -12,9 +12,7 @@ In `Command Prompt`:
 powershell RedditLockscreen [-help] [-install] [-showpic] [-showlog] [-config] [-list] [-add] [-remove] [-uninstall] [[-subreddit] [-sort] [-nsfw]]
 ```
 
-Naturally, both need admin rights.
-
-Use `RedditLockscreen -help` for help.
+Both will need admin rights to work.
 
 ### Paramaters
 
